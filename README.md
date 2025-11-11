@@ -81,7 +81,7 @@ CHATBOT_SECTORIEL_MERM/
    Créer un fichier `.env` à la racine du projet avec la clé d’API correspondante :
 
    ```bash
-   OPENAI_API_KEY=xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   API_KEY=xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
    ```
 
 ---

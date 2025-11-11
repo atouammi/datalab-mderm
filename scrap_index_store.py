@@ -44,7 +44,7 @@ import fitz  # PyMuPDF
 
 
 # ---- Répertoire de stockage ----
-DATA_DIR = Path("datascrape")
+DATA_DIR = Path("database")
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 CACHE_FILE = DATA_DIR / "scraping_cache.json"

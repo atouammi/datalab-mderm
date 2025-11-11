@@ -140,7 +140,7 @@ Une fois exécuté, l’assistant est prêt à répondre aux requêtes en langag
 
 * Les données intégrées dans la base de connaissances doivent être **validées et autorisées à la diffusion**.
 * Les clés d’API et informations sensibles doivent être conservées dans le fichier `.env`, **non partagé publiquement**.
-* Les échanges utilisateurs ne sont pas conservés par défaut, sauf configuration spécifique à des fins d’audit interne.
+
 
 ---
 

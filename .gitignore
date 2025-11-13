@@ -1,0 +1,13 @@
+__pycache__
+
+data
+
+.env
+*.example
+
+.vscode
+.gradio
+
+.venv
+
+chroma.sqlite3

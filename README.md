@@ -1,4 +1,3 @@
-
 # 💬 CHATBOT_SECTORIEL_MERM
 
 ## 🧠 Présentation du projet
@@ -12,11 +11,11 @@ Le chatbot repose sur des technologies d’**intelligence artificielle** et de *
 
 ## 🎯 Objectifs spécifiques
 
-* Centraliser l’information sectorielle dans une **base de connaissances unifiée** ;
-* Fournir aux utilisateurs un **accès rapide à des réponses fiables et vérifiables** ;
-* Automatiser une partie de la **recherche d’informations et de l’aide à la décision** ;
-* Garantir la **cohérence et la traçabilité** des réponses produites ;
-* Favoriser une **communication institutionnelle harmonisée**.
+- Centraliser l’information sectorielle dans une **base de connaissances unifiée** ;
+- Fournir aux utilisateurs un **accès rapide à des réponses fiables et vérifiables** ;
+- Automatiser une partie de la **recherche d’informations et de l’aide à la décision** ;
+- Garantir la **cohérence et la traçabilité** des réponses produites ;
+- Favoriser une **communication institutionnelle harmonisée**.
 
 ---
 
@@ -35,11 +34,11 @@ CHATBOT_SECTORIEL_MERM/
 
 ## ⚙️ Fonctionnalités principales
 
-* **Scraping et intégration des sources d’information** : récupération automatique de contenus institutionnels et sectoriels ;
-* **Indexation sémantique** : structuration des données pour permettre une recherche intelligente par similarité de sens ;
-* **Dialogue en langage naturel** : interprétation des requêtes des utilisateurs et formulation de réponses adaptées ;
-* **Références et traçabilité** : les réponses générées s’appuient sur des sources identifiées et consultables ;
-* **Mise à jour dynamique** : possibilité d’enrichir la base de connaissances au fil du temps.
+- **Scraping et intégration des sources d’information** : récupération automatique de contenus institutionnels et sectoriels ;
+- **Indexation sémantique** : structuration des données pour permettre une recherche intelligente par similarité de sens ;
+- **Dialogue en langage naturel** : interprétation des requêtes des utilisateurs et formulation de réponses adaptées ;
+- **Références et traçabilité** : les réponses générées s’appuient sur des sources identifiées et consultables ;
+- **Mise à jour dynamique** : possibilité d’enrichir la base de connaissances au fil du temps.
 
 ---
 
@@ -47,15 +46,15 @@ CHATBOT_SECTORIEL_MERM/
 
 ### Prérequis
 
-* **Python 3.9 ou version ultérieure**
-* Gestionnaire de paquets **pip**
+- **Python 3.9 ou version ultérieure**
+- Gestionnaire de paquets **pip**
 
 ### Dépendances principales (définies dans `requirements.txt`)
 
-* `langchain` : gestion du raisonnement et de la mémoire conversationnelle
-* `openai` ou `ollama` : moteur d’intelligence conversationnelle (LLM)
-* `faiss` ou `chroma` : moteur d’indexation et de recherche vectorielle
-* `beautifulsoup4`, `requests` : extraction et traitement des contenus web
+- `langchain` : gestion du raisonnement et de la mémoire conversationnelle
+- `openai` ou `ollama` : moteur d’intelligence conversationnelle (LLM)
+- `faiss` ou `chroma` : moteur d’indexation et de recherche vectorielle
+- `beautifulsoup4`, `requests` : extraction et traitement des contenus web
 
 ---
 
@@ -138,17 +137,14 @@ Une fois exécuté, l’assistant est prêt à répondre aux requêtes en langag
 
 ## 🔒 Sécurité et confidentialité
 
-* Les données intégrées dans la base de connaissances doivent être **validées et autorisées à la diffusion**.
-* Les clés d’API et informations sensibles doivent être conservées dans le fichier `.env`, **non partagé publiquement**.
-
+- Les données intégrées dans la base de connaissances doivent être **validées et autorisées à la diffusion**.
+- Les clés d’API et informations sensibles doivent être conservées dans le fichier `.env`, **non partagé publiquement**.
 
 ---
 
 ## 📅 Perspectives d’évolution
 
-* Déploiement d’une **interface dans Nextcloud** ;
-* Intégration d’un **moteur de recherche intelligent** interne ;
+- Déploiement d’une **interface dans Nextcloud** ;
+- Intégration d’un **moteur de recherche intelligent** interne ;
 
-* Identification des **cas d'usage** (a venir)
-
-
+- Identification des **cas d'usage** (a venir)

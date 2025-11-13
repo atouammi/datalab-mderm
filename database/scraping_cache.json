@@ -1,0 +1,1112 @@
+{
+  "9d5bf05e66cc519e10553f8e45db49dd": {
+    "url": "https://energie.gouv.tg/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947233.0813398
+  },
+  "2bdd4c63b5833fe1f9218c9bb6080726": {
+    "url": "https://energie.gouv.tg/documentation/",
+    "type": "html",
+    "chunks": 9,
+    "timestamp": 1762947240.2731025
+  },
+  "a2d80e15c7e0d2cc7a6fb5b1f1571301": {
+    "url": "https://energie.gouv.tg/cabinet-du-ministre/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947249.3608983
+  },
+  "a58c521341c46c9bce150fd0d015fb97": {
+    "url": "https://energie.gouv.tg/fonctionnement-du-ministere/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947260.8407521
+  },
+  "0655b81589783f3bf46780a042aebdef": {
+    "url": "https://energie.gouv.tg/projet/volet-extension-du-projet-dextension-du-reseau-electrique-de-lome-perel/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947277.156754
+  },
+  "34d224f8d2f50026b78355c729e15808": {
+    "url": "https://energie.gouv.tg/projet/volet-extension-du-priset-finance-par-la-banque-mondiale/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947283.17179
+  },
+  "deb3f7c97c28bdbe713588b5b6f08f60": {
+    "url": "https://energie.gouv.tg/projet/construction-dune-centrale-solaire-de-50-mwc-a-blitta/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947289.4193861
+  },
+  "4b67a0f6ddac050b1087d4888cafe632": {
+    "url": "https://energie.gouv.tg/projets/",
+    "type": "html",
+    "chunks": 7,
+    "timestamp": 1762947295.7892916
+  },
+  "65d89d9a09c5e93176b1ec540fcbf158": {
+    "url": "https://energie.gouv.tg/actualites/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947303.5614564
+  },
+  "be2c0f3a907507dd01d0ad0ec77cb387": {
+    "url": "https://energie.gouv.tg/category/deplacements-visites/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947311.0327587
+  },
+  "2fff199ea5ad2dfdb3867cc70159a80e": {
+    "url": "https://energie.gouv.tg/category/blog/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947322.740085
+  },
+  "bed05082417e89a5b910624160fde82a": {
+    "url": "https://energie.gouv.tg/tag/energie/",
+    "type": "html",
+    "chunks": 3,
+    "timestamp": 1762947329.316643
+  },
+  "d5429eb84916923a69daca6db223d69e": {
+    "url": "https://energie.gouv.tg/tag/hydrocarbures/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947335.9871159
+  },
+  "d264207a382dac8f4ff261c7c309ffb3": {
+    "url": "https://energie.gouv.tg/tag/mines/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947344.8516693
+  },
+  "df0993c6727cc7ac70d621d00464ab72": {
+    "url": "https://energie.gouv.tg/tag/gouvernance-miniere/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947356.1089716
+  },
+  "2aefebf340f04ef8d8fb64c35191d73e": {
+    "url": "https://energie.gouv.tg/africa-solar-belt-la-chine-offre-3-900-systemes-solaires-au-togo/",
+    "type": "html",
+    "chunks": 7,
+    "timestamp": 1762947362.7305925
+  },
+  "b752db6edd61d595f4e1dd44cd49186f": {
+    "url": "https://energie.gouv.tg/lancement-du-programme-de-digitalisation-des-services-du-ministere-charge-de-lenergie-et-des-ressources-minieres/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947372.25203
+  },
+  "5cfc8022f8f19fa25667d5b194fbb44d": {
+    "url": "https://energie.gouv.tg/cizo-plus-de-312-600-foyers-electrifies-des-milliers-de-vies-transformees/",
+    "type": "html",
+    "chunks": 7,
+    "timestamp": 1762947379.612598
+  },
+  "2efe55f78c57d392746eccb47262ceec": {
+    "url": "https://energie.gouv.tg/perel-priset-perecut-3-initiatives-pour-accelerer-lelectrification-du-togo/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947388.4770246
+  },
+  "1ef9859d70f8a2f7ea09081af8efe3d3": {
+    "url": "https://energie.gouv.tg/le-togo-adopte-son-pacte-national-de-lenergie-et-sengage-pour-un-acces-universel-a-lelectricite-dici-2030/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947397.7443383
+  },
+  "8ee3d072e08219f33ff0ec01eb1c675a": {
+    "url": "https://energie.gouv.tg/cooperation-energetique-le-togo-explore-le-projet-salkadamna-avec-le-niger/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947405.242761
+  },
+  "7ac392a9d3bcd7a59a812ba99fb257a1": {
+    "url": "https://energie.gouv.tg/cloture-du-projet-proenergie-un-engagement-reussi-pour-lelectrification-rurale-durable-au-togo/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947412.0503669
+  },
+  "0921b4dcb037c8f5e050aa41f29c64d4": {
+    "url": "https://energie.gouv.tg/ministres/ministere-des-mines-et-des-ressources-energetique/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947426.0846539
+  },
+  "f68be71eb3251d6590a31cdc1b05bd32": {
+    "url": "https://energie.gouv.tg/attributions-et-objectifs/",
+    "type": "html",
+    "chunks": 3,
+    "timestamp": 1762947432.6377206
+  },
+  "ddd51479a5dd89b89b220874d538ffb9": {
+    "url": "https://energie.gouv.tg/contact/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947438.5416846
+  },
+  "ffc31a1626cb5923e42cfd7a91090b54": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/2025/01/053-MMRE-Arrete-relatif-au-controle-technique-des-installations-electriques-et-a-lefficacite-energetique.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947444.8541036
+  },
+  "f23eef2b90c2028e300fef7fec4667c7": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/2025/01/RAPPORT-ITIE-2022.pdf",
+    "type": "pdf",
+    "chunks": 455,
+    "timestamp": 1762947447.7435093
+  },
+  "f79d74af6e67b9b6247a51d690ad2652": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2017/Permis%20de%20recherche%20nickel,%20zinc,plomb,%20or%20et%20métaux%20à%20la%20Sté%20Kam%20Nico%20à%20Kamina5_0.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947451.2482972
+  },
+  "dd8883e342953e3fa1a48c672539b59d": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2017/Permis%20de%20recherche%20sur%20le%20diamant%20à%20la%20société%20KALYAN%20ressources%20à%20Gobè_0.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947453.2128682
+  },
+  "81ffe2e97bab070ca50ae69ec1942721": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2018/01-Janvier/Permis%20de%20recherche%20nickel,%20zinc,plomb,%20or%20et%20métaux%20à%20la%20Sté%20Kam%20Nico%20à%20Kamina5.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947455.1163628
+  },
+  "8abfecb7e905005c06e6cfb873111dce": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2018/01-Janvier/Permis%20de%20recherche%20sur%20l'or%20à%20la%20société%20JIA%20Entreprise%20Mining%20SA%20à%20Koumoniadé.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947457.212656
+  },
+  "f8f6f3a18abb41c24ffef874d86a1429": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2018/01-Janvier/Permis%20de%20recherche%20sur%20le%20diamant%20à%20la%20société%20KALYAN%20Ressources%20à%20Klabè%20Ekokpa.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947459.877436
+  },
+  "47ba5731d377f3dc08884d3e42885a34": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2018/01-Janvier/Permis%20de%20recherche%20sur%20le%20diamant%20à%20la%20société%20KALYAN%20ressources%20à%20Gobè.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947461.8499205
+  },
+  "72e4c03d0ee7dd0691104d12daadb67d": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2018/01-Janvier/Permis%20de%20recherche%20sur%20le%20diamant%20à%20la%20société%20KALYAN%20ressources%20à%20Gobè_0.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947464.0311363
+  },
+  "95d7d8400696451d14ab6c7ecc67d8c5": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2018/01-Janvier/Permis%20de%20recherche%20sur%20le%20nickel,zinc,plomb,or%20et%20métaux%20à%20la%20société%20Kam%20Nico%20à%20Kamina3.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947465.9410355
+  },
+  "72d2894bcf15d987cccf927d19bc3d91": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2018/02-Fevrier/Loi%20relative%20contribution%20société%20minière%20dvmt%20%20local.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947468.4426675
+  },
+  "369a132d8a2f0e2a7148c27299044c14": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2018/02-Fevrier/Loi_2009-013.pdf",
+    "type": "pdf",
+    "chunks": 31,
+    "timestamp": 1762947470.2715118
+  },
+  "6ca4afb5513a9d5b21ad0490393d8867": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/07-%20Juillet/AVIS%20A%20MANIFESTATION%20D'INTERET%20RECRUTEMENT.pdf",
+    "type": "pdf",
+    "chunks": 15,
+    "timestamp": 1762947499.6626782
+  },
+  "bcaf9c6bfa1c76ce584421a970c983e6": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/07-%20Juillet/COMUNIQUE%20DE%20PRESSE%20KEKELI%20EFFICIENT%20POWER%2012%2006%202019_0.pdf",
+    "type": "pdf",
+    "chunks": 3,
+    "timestamp": 1762947501.5890481
+  },
+  "5b9a3d6a6c9d63b3a038f32a7afabcfa": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AAO%20N°001%20POUR%20RECENSEMENT_DIAGNOSTIC%20OUVRAGES%20EP%20AU%20TOGO.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947503.5951161
+  },
+  "fadf720294bbf905e0643a9f5ad1c647": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AAOR%20MT-BT%20Atakpame.pdf",
+    "type": "pdf",
+    "chunks": 3,
+    "timestamp": 1762947505.8463867
+  },
+  "346bb90b646c0cc361eca1dc2959e372": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%20001_MME_CAB_DGMG_DRGM_2018_JUN%20HAO%20MINING%20SA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947509.5106103
+  },
+  "75e554ce092fed9b7423786f4dc9eca1": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%20002_MME_CAB_DGMG_DRGM_2018_JUN%20HAO%20MINING%20SA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947511.7251797
+  },
+  "170fa1f2c5e7c0a5c275aaa62b71d1f5": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%20003_MME_CAB_DGMG_DRGM_2018_JUN%20HAO%20MINING%20SA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947513.9552941
+  },
+  "ab445702479e7950c42c641776e8ed1f": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%20014%20RENOUVELLMENT%20PERMIS%20CHEZ%20ONCLE%20A%20KPOGAN.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947516.430892
+  },
+  "7f59ec8e83bfdc655a275993b64a347c": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%20017_MME_CAB_DGMG_DRGM_2018_IMM%20COMMUNICATIONS%20AFRIQUE%20SARLU.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947518.7395718
+  },
+  "ec27084ec674a65cc3842adbfa5a0adf": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%2007%20PERMIS%20EXPLOITATION%20LAGUDA%20ET%20FILS%20A%20EZOR.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947521.1683633
+  },
+  "75562a3e22b7422e85445f059d1215ce": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%2042%20PERMIS%20RENOUVELEMENT%20GRANUTOGO.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947523.5329165
+  },
+  "d624e35bb91ef161b82ec4aba83f0cb7": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%2043%20PERMIS%20PETITE%20ECHELLE%20SAD%204EME%20LAC%20A%20AKODESSEWA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947526.0063086
+  },
+  "ee61138a84b40519df8220c09b09b62a": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%2044%20PERMIS%20EXPLOITATION%20JOVIALE%20A%20EZOR.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947528.2860053
+  },
+  "a7988aae8a6b56b9383f558680e46de2": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%2045%20RENOUVELLEMENT%20PERMIS%20SOROUBAT%20A%20WORO.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947530.4819298
+  },
+  "46ff169efd4a172a2a6062a6f9ca96cd": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%2057_MME_CAB_DGMG_DRGM_2018_JUN%20HAO%20MINING%20TOGO%20SA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947532.6355345
+  },
+  "01749174a181ae295c88b0a4b3cbc099": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N%2069_MME_CAB_DGMG_DRGM_2017_DZI-NAKPOE%20MINERALS%20SARL.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947535.099356
+  },
+  "f8f76d36d77313307e8f105b935931b7": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N004%20PORTANT%20CESSION%20PERMI%20EXPL%20D'OR%20DE%20ALZEMA%20A%20JUN%20HAO%20MINING.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947537.4174435
+  },
+  "85523e99972c4de93774296f71789d8c": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N005%20RENOUVELLEMENT%20PERMIS%20LES%20AIGLES%20A%20GOKA%20KOPE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947539.6612997
+  },
+  "6b1b575d2a61fda379421747e795537c": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N006%20RENOUVELLEMENT%20PERMIS%20LES%20AIGLES%20A%20AGBELOUVE%20TODOME.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947541.8760612
+  },
+  "e0ffdeb3423895e85bc5c90ca74c7231": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N008%20PERM%20GNEISS%20ECOBAK%20A%20LASSA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947544.0932424
+  },
+  "6880108b0afacf70c0a85420ea3b1720": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N012%20PERM%20SABLE%20MERCIFUL%20LIGHT.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947546.4343634
+  },
+  "5e70a3e5dc5ed5cc4301dc62895a71a7": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N022%20RENOUVELLEMENT%20PERMIS%20MATERIAUX%20CONSTRUCTION%20%20EESG%20A%20BOLOU%20VAVATSI.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947548.7689838
+  },
+  "f0f6abdf099e814dd25a2bd7691221a9": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N023%20RENOUVELLEMENT%20PERMIS%20US%20XIN%20ALAFIA%20A%20ADANGBE%20KPEVE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947550.9891787
+  },
+  "84b97c3f564959f00354c2e36a773f53": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N029%20REN%20PERMI%20GNEISS%20TOGO%20RAIL.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947553.2718902
+  },
+  "a15c4fa8f1e1e32fe66a6c3e3f706f81": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N067%20PERM%20EXP%20SABLE%20NATIVITE%20INVESTE%20A%20AKOUMAPE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947555.510828
+  },
+  "22f23960a06af823022830118545f83a": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N36%20PERMIS%20AKM%20A%20DALAVE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947557.794621
+  },
+  "79ec19bc39f14237f336a6e46bc6f94c": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N46%20PERMIS%20XIN%20FA%20SARL%20U%20A%20SEDINA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947560.2345765
+  },
+  "1a5d446b50e4bea5a178bb5600913aa6": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N68%20PERMIS%20SEATES.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947562.6056635
+  },
+  "b23102b4e6c23dcbfe9d26273dcbcc3a": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N71%20PERM%20EXPL%20SABLE%20AKICOM%20A%20EZOR.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947565.0380735
+  },
+  "073784e6c967e867613af50ba4963005": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20N72%20PERMIS%20TERRA%20NOVA%20A%20AGODEKE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947567.488394
+  },
+  "d12304240ee473cfeb7ee821f78a5683": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20PERMIS%20EXPLOITATION%20TKS%20ET%20FILS%20A%20EZOR.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947569.9885542
+  },
+  "1bcbe5a841473f1fd87da8f9ecfc3bd8": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20n°%20020%20Shehu%20Dan%20Fodio.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947572.1491876
+  },
+  "b8309f2e7a1b66834fcfe45c6a55a0d5": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20n°%20026%20TGC-SA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947574.3836718
+  },
+  "f652d64d044c85ec65f4fd05c60a9a00": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20n°%20032%20permis%20Almacar.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947576.5830975
+  },
+  "78b51a881b48143920f31f7bfc71efa7": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20n°%20045%20permis%20Satem.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947578.8095224
+  },
+  "d1693d1971d22c173238c8a66662453b": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20n°%20065%20permis%20Granutogo.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947580.9526103
+  },
+  "72bfefff02729679aae520c8eee1f855": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRETE%20n°%2009%20permis%20Togo%20Carrière.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947583.0884683
+  },
+  "6e533be31827a35087e6275e9635fb5e": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/ARRTE%20N%20014%20PERMIS%20EXPLOITATION%20SESAG%20A%20AKATSAN.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947585.4431477
+  },
+  "b9152168e1cc90921ddcc3d181eab123": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0103%20EXPL%20ARTISANALE%20DE%20SABLE%20A%20GOUMOU%20KOPE%20PAR%20KAROS.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947587.644365
+  },
+  "de5305777675015b025b9fd09a5c51cd": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0127%20EXPL%20ARTISANALE%20DE%20SABLE%20A%20AGOUDJA%20BADJA%20PAR%20CLEVER.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947589.8675225
+  },
+  "133357013d3226098df6beb7061ab39a": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0129%20EXPL%20ARTISANALE%20DE%20SABLE%20A%20DALAVE%20YOTIME%20PAR%20IMPECCABLE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947591.9949913
+  },
+  "394efc5342ec0778fafdf6cf84a3d150": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0156%20EXPL%20ARTISANALE%20DE%20SABLE%20A%20EZOR%20LABAVI%20PAR%20PRONOSTIC.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947594.0470006
+  },
+  "8987e82d438002a02a20c7a26bf0717e": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N017%20EXPL%20ARTISANALE%20DE%20SABLE%20A%20TAKLAVE%20PAR%20COLOMBE%20VOYAGE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947596.2189565
+  },
+  "cc52ba4e1b0b21ece1281ebc840d0403": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0180%20EXPL%20ARTISANALE%20SABLE%20ETS%20PYPYSCO%20A%20ABATE%20KOPE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947598.371402
+  },
+  "65807eaa93f9cd0931b518f4c6051e3f": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0182%20EXPL%20ARTISANALE%20SABLE%20ATTIO%20ET%20FILS%20A%20GOUMOU%20KOPE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947600.61718
+  },
+  "e605ced4ff6f8ebaf6345c85bdfd849f": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0188%20EXPL%20ARTISANALE%20SABLE%203FCI%20A%20AKOUMAPE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947602.8571732
+  },
+  "17ce49140bda010065d1b26007a7fda1": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0189%20EXPL%20ARTISANALE%20SABLE%20INFINISABLE%20A%20AKEPE%20KPEKOME.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947604.9986367
+  },
+  "add352745c4268d087602fda615a1570": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0192%20EXPL%20ARTISANALE%20SABLE%20IMPECCABLE%20A%20DALAVE%20AGBADOVINOU.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947607.3715482
+  },
+  "92db8ed2c4e9f36e64e9ae4d57bc0c1c": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0204%20EXPL%20ARTISANALE%20SABLE%20JOVIALE%20A%20DALAVE%20DJEVE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947609.5446992
+  },
+  "b0ccd89ad1adb721258f7bd52d6715e1": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0267%20EXPL%20ARTISANALE%20SABLE%20NAVIDO%20A%20KETA%20AKODA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947612.2450206
+  },
+  "7b7ba55a7450254db4aa400ad1cabea8": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0277%20EXPL%20ARTISANALE%20SABLE%20SOTESSGRAV%20A%20DALAVE%20ATCHANVE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947615.5534902
+  },
+  "afe4af219add92a41d5f70a817f00f23": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0278%20EXPL%20ARTISANALE%20SABLE%20DAT%20A%20DALAVE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947617.9534009
+  },
+  "87d215493c62a53b2fd39f5ca4d3d311": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0287%20EXPL%20ARTISANALE%20SABLE%20SILME%20BTP%20A%20ABATE%20KOPE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947620.3754148
+  },
+  "50057935f18ab0b9e5ebbe3557832d78": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0320%20EXPL%20ARTISANALE%20SABLE%203FCI%20A%20AKATSAN.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947622.6267755
+  },
+  "7b20ad73c8545a1109e7a992a4be82c5": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0326%20EXPL%20ARTISANALE%20SABLE%20OMICAP%20A%20DALAVE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947624.9833612
+  },
+  "dc4576ac010680144a818b76451c69af": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0341%20EXPL%20ARTISANALE%20SABLE%20SESAG%20A%20TSIDEME.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947627.591461
+  },
+  "61dc989b4ca7b57652660e2749e3b2fa": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0387%20EXPL%20ARTISANALE%20SABLE%20DAT%20A%20EZOR.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947629.9638205
+  },
+  "45e9e9138f85d0fe8249004d8b5bfe32": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0404%20EXPL%20ARTISANALE%20SABLE%20AGBEMEFA%20A%20TIGOE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947632.2532396
+  },
+  "ac72bdcfc6382b292eb9696b0f498437": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0467%20EXPL%20ARTISANALE%20SABLE%20INFINISABLE%20A%20AKEPE%20ATIGLIME.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947634.608012
+  },
+  "3de6ca36f42711871d1b99b4fcade2d3": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0477%20EXPL%20ARTISANALE%20SABLE%20ALINOV%20A%20NYITAKPO.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947636.76353
+  },
+  "c4dd68eb7d75ca8b22b3e6f5f9c4e93c": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0511%20EXPL%20ARTISANALE%20SABLE%20L'EGRENEUR%20A%20TIGOE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947639.1157343
+  },
+  "ee1929498e363b5554d32cb2bfada4bb": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0512%20EXPL%20ARTISANALE%20SABLE%20SAHARA%20WORLD%20A%20TIGOE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947641.3079178
+  },
+  "3c28810e345f30b6a7265f6cb7c8d47d": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0513%20EXPL%20ARTISANALE%20SABLE%20SAHARA%20WORLD%20A%20TOKA.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947643.653487
+  },
+  "58f780acb6479f33358319d78adb3b64": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0530%20EXPL%20ARTISANALE%20SABLE%20FAMOUS%20A%20DALAVE%20EGBO.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947645.9026787
+  },
+  "219f573e8e3bf31dba761de37f59b486": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0531%20EXPL%20ARTISANALE%20SABLE%20FISSO%20A%20TSIDEME.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947648.062657
+  },
+  "c6daae13226970c9419230c4ab64f445": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0532%20EXPL%20ARTISANALE%20SABLE%20FIOKOUNA%20DE%20DIEU%20A%20DJAPLEME.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947650.350823
+  },
+  "ca46679fd642119b35f99fc14d6b15e1": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0538%20EXPL%20ARTISANALE%20SABLE%20STARS%20SA%20A%20DALAVE%20NYIVE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947652.6047883
+  },
+  "c3fce01444c3e88976ecfaecaf5e8ca8": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N0548%20EXPL%20ARTISANALE%20SABLE%20IMPECCABLE%20A%20DALAVE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947654.812986
+  },
+  "c7fab47032a4de1ee0dc22a9f96206bd": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N059%20EXPL%20ARTISANALE%20SABLE%20AMP%20A%20IKO%20AROUKA%20(OGOU).pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947656.9540682
+  },
+  "e26ae33b3213cb4e53c43867cb3b20f0": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N068%20EXPL%20ARTISANALE%20SABLE%20MERCIFUL%20LIGHT%20A%20TIGOE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947659.2876813
+  },
+  "55e9362ff4960dc5b35166d40837485f": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/AUTORISATION%20N213%20EXPL%20ARTISANALE%20SABLE%20ACI%20A%20ABATE%20KOPE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947661.4957585
+  },
+  "1b561bef5069b19d4609a1f91197b856": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°%20004%20SNTC%20à%20Goka-%20Kopé.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947663.770403
+  },
+  "7db600ac94998dd08f5c2a4f9ec7336e": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°%20005%20U.S.XIN-ALAFIA%20à%20Adangbé-Kpévé.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947666.0344617
+  },
+  "4be4ae70e8c28dc7c7943d71e1c9ac73": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°%20014%20SESAG%20à%20Sadayame%20(Hahotoé).pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947668.2717173
+  },
+  "4a81eda2038222b3962e10e31540792a": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°%20015%20MIDNIGHT%20SUN%20SA%20à%20Tchikpé.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947670.6914847
+  },
+  "b02f6f6b73130ab157768d7db283aa8b": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°%20018%20EESG%20à%20Bolou%20Vavatsi.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947672.8942227
+  },
+  "42d3c8ec71d64852b9d873043b568836": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°%2021%20Inex%20CARRIERES%20à%20Adzrala%20Kopé.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947675.2377634
+  },
+  "33732132a50eb317bcd245864f6ff970": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°%2030%20Ets%20SAMARIA%20à%20Dévégo%20(canton%20de%20Baguida).pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947677.612436
+  },
+  "4c1ab431c17e9442de2fe2f1792fd954": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°%2031%20Société%20Africaine%20de%20Dragage%20(S.A.D.)%20dans%20la%20préfecture%20des%20Lacs.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947681.0897179
+  },
+  "05edbe984fed5e700bbaeffc1ee901a6": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°42%20Colas%20à%20Gbleinvié.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947683.2779846
+  },
+  "fe2d9849db569980e1eebc5ba18fc16e": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°46%20AGBEMEFA%20à%20Akagamé-Adougbléwu.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947685.380006
+  },
+  "25448c5499310b3247182dc8a5de7780": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20N°62,%20permis%20TOGO%20MATERIAUX%20à%20Gamé-Kové.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947687.559991
+  },
+  "50647b06782437026ef658ee6bcf5acc": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°001%20CITOW%20à%20Adangbé-Adidokpo.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947690.0406344
+  },
+  "a3cbab4f3c5a8d3078e4c3ba17359edc": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°45%20permis%20expl%20SOTESSGRAV%20à%20Yobo.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947692.2454386
+  },
+  "e47fac4ddc190fbe8e9dcaa7d6cfa2d9": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°46%20permis%20expl%20ACI%20à%20Abatékopé.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947694.512299
+  },
+  "33f94e6dfd711c68840735802e1fd3ba": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°60%20permis%20exp%20NATIVITE%20INVEST%20à%20Tchidémé.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947696.9421194
+  },
+  "c624f2c0aeb239e0ce8b4344015cb9f5": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°60,%20permis%20Ets%20IMPECABLE.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947699.1167996
+  },
+  "40e4cfa0eee30e34139af30a709f22a1": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°67%20ECOB%20sur%20rivière%20Kawa.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947701.4467828
+  },
+  "59196d409051f126579c6d566702d350": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°68%20ECOB%20à%20Soumdina.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947703.690734
+  },
+  "818e11f75ab72ce60ebc2c72371952c9": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°69%20ECOB%20sur%20rivière%20Kara.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947706.0178325
+  },
+  "c754ff343adfb926fe88c103342b65e2": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20n°70%20SST%20à%20Agbadovinou.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947708.3033214
+  },
+  "62eba2cb627fd779af56945f3208c0c6": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/Arrêté%20permis%20Option%20Transit%20à%20Sévagan.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947710.5359073
+  },
+  "9b26b9fc2831351f2f636818c51ba664": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/DECRET%20N%202005-051%20PORTANT%20MODIFICATION%20DU%20DECRET%20N%2096-168%20DU%20PERMIS%20EXPLOITATION%20WACEM%20A%20TABLIGBO.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947712.5966291
+  },
+  "82aef4115584ff8bad059bee2d792f65": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/DECRET%20N%202009-177%20PERMIS%20GRANDE%20ECHELLE%20CALCAIRE%20ZONE%20A%20WACEM%20A%20TABLIGBO.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947714.7744849
+  },
+  "492e7b72edd7febaf119ccab085be882": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/DECRET%20N%2096-168%20PERMIS%20EXPLOITATION%20GRANDE%20ECHELLE%20WACEM%20A%20TABLIGBO.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947718.6679535
+  },
+  "3a4cdd6478bf221a0c1ebe5858082aee": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/DECRET%20N°2008-021%20PERMIS%20MM%20MINING.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947720.8960824
+  },
+  "d8f2ef412821e6dc049df8374d60aa4d": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/DECRET%20N°2009-178%20PERMIS%20SCANT%20OGO%20MINES%20(1).PDF",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947723.104233
+  },
+  "76490920221c40849ae64c8d78d8f6be": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/DECRET%20N°2010-144%20PERMIS%20POMAR.PDF",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947725.3845947
+  },
+  "b84850bc97e7450c7f3500d029986f54": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/POINT%20DE%20L'EVOLUTION%20%20DE%20L'EXPLOITATION%20DU%20FER_20-01-2016%20(1).pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947727.4861448
+  },
+  "fafec8769b650226f33a64dc0b62eaf7": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/RETRAIT%20DES%20PERMIS%20DE%20KALYAN%20RESOURCES%20SAU.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947729.5759323
+  },
+  "5faeff28a4f657f31f9100494caf0ced": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/SUSPENSION%20DES%20ACTIVITES%20DE%20MM%20MINING_10-02-2016%20(1).pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947731.6097054
+  },
+  "d680046f97f0a305df8a633b91172558": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/SUSPENSION%20DES%20PERMIS%20MAZZAROTH%20WEALTH%20BUILDERS%20SARL.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947733.6311023
+  },
+  "5fd4ef07e1753c8d126d61fbe76ff0d2": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2019/08-Aout/arrêté%20ECOB%20CARRIERE%20à%20Soumnidina.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947735.9689803
+  },
+  "96f4e6edb185082c76e0668bd9bf1261": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2020/COMMUNIQUE%20DU%20MME.pdf",
+    "type": "pdf",
+    "chunks": 0,
+    "timestamp": 1762947737.8263102
+  },
+  "68053ae1cca8e3b23a0b7df3cbc305e4": {
+    "url": "https://energie.gouv.tg/wp-content/uploads/files/2021-02/Avis%20Appel%20d_offres%20MT-BT%20MEM%202021.pdf",
+    "type": "pdf",
+    "chunks": 5,
+    "timestamp": 1762947741.6442924
+  },
+  "65cf9e557130591e373bde47c28187bc": {
+    "url": "https://energie.gouv.tg/profil/paul-mawussi-kakatsi/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947746.8927734
+  },
+  "abd38111ac27348bd9beff26f490d851": {
+    "url": "https://energie.gouv.tg/profil/aminata-ba/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947754.9078496
+  },
+  "5926ca5f32fef16b08658471776c104d": {
+    "url": "https://energie.gouv.tg/project_cat/en-cours/",
+    "type": "html",
+    "chunks": 3,
+    "timestamp": 1762947761.940042
+  },
+  "12a29f46b61b8a0c471b4b75a5953503": {
+    "url": "https://energie.gouv.tg/projet/construction-dune-centrale-de-65-mwc-a-kekeli/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947769.2619565
+  },
+  "ba59169991763014eb25bced0c9b52d0": {
+    "url": "https://energie.gouv.tg/project_cat/realises/",
+    "type": "html",
+    "chunks": 3,
+    "timestamp": 1762947776.7563756
+  },
+  "f6261221ca2cb4184871baa6fd1ccb64": {
+    "url": "https://energie.gouv.tg/projet/projet-de-fourniture-et-installation-des-kits-solaires-pour-certains-menages-a-fort-indice-de-pauvrete-dans-la-region-des-savanes-ashden-133-menages/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947784.3954263
+  },
+  "6b91f9bc1cd7a94668a09d08c5fdb4d2": {
+    "url": "https://energie.gouv.tg/projet/projet-dinstallation-des-groupes-electro-solaires-pour-les-bases-militaires-dans-la-region-des-savanes/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947791.7454777
+  },
+  "9ecd41806f33be85cdf60cfdb6cc7c4f": {
+    "url": "https://energie.gouv.tg/projet/projet-delectrification-de-187-localites-rurales/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947798.8185709
+  },
+  "6bb4fb4aa5d668c575c819baad452585": {
+    "url": "https://energie.gouv.tg/projet/projet-delectrification-de-78-localites-rurales/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947805.7598686
+  },
+  "5f352f3e1ebf881acfc11196b73c2fba": {
+    "url": "https://energie.gouv.tg/avis-a-manifestation-dinteret-pour-le-recrutement-dun-cabinet-de-conseil/",
+    "type": "html",
+    "chunks": 3,
+    "timestamp": 1762947812.5536747
+  },
+  "aa99e6f28394f557958f8b18a2f052b3": {
+    "url": "https://energie.gouv.tg/togo-mise-en-service-de-la-mine-de-manganese-de-nayega/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947820.7630942
+  },
+  "5360f09381a8670cfb6fa98304e1747b": {
+    "url": "https://energie.gouv.tg/atelier-technique-pour-le-developpement-de-400-mw-solaires-au-togo/",
+    "type": "html",
+    "chunks": 7,
+    "timestamp": 1762947829.7847722
+  },
+  "8565c34ab5f3a42b9aad1228cbc7d67e": {
+    "url": "https://energie.gouv.tg/pacte-national-de-lenergie-du-togo-mission-300/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947836.757973
+  },
+  "dda6a6089be689746c09bbb510948d2b": {
+    "url": "https://energie.gouv.tg/lancement-des-travaux-de-la-centrale-solaire-de-dapaong-le-togo-franchit-un-cap-vers-sa-souverainete-energetique/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947843.6930876
+  },
+  "c3e4897b8df581b5b5da0c7802b36a79": {
+    "url": "https://energie.gouv.tg/actualites/2/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947850.8401651
+  },
+  "329cfce80ae010acc65ffc25831b175c": {
+    "url": "https://energie.gouv.tg/actualites/3/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947857.9987724
+  },
+  "0917fed76384eb806ea9ce02f91e2d00": {
+    "url": "https://energie.gouv.tg/actualites/4/",
+    "type": "html",
+    "chunks": 2,
+    "timestamp": 1762947865.5578618
+  },
+  "dc6329b10874a395fdcb1eda07962692": {
+    "url": "https://energie.gouv.tg/vers-lindependance-energetique-le-togo-vient-de-signer-un-contrat-avec-la-sfi/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947872.6344004
+  },
+  "dbaf7917226293ab8268f78f0362d5b3": {
+    "url": "https://energie.gouv.tg/energies-une-preoccupation-mondiale-lasi-se-prete-loreille-au-togo/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947880.5363858
+  },
+  "657a437acbcaff15e8eb00d419efdd2a": {
+    "url": "https://energie.gouv.tg/category/actualite/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947887.761854
+  },
+  "996dd7dae9853105bfd3c6d6fdce7ad4": {
+    "url": "https://energie.gouv.tg/secteur-des-mines-et-de-lenergie-les-ministres-recoivent-les-voeux-du-nouvel-an/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947894.8595006
+  },
+  "7b84edbeed0bac1cf084b5e34faf1268": {
+    "url": "https://energie.gouv.tg/portrait-du-ministre-eklo/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762947901.785093
+  },
+  "f77f28046e54d52505f7e5ed8bc2cc1e": {
+    "url": "https://energie.gouv.tg/togo-le-ministre-des-mines-et-des-ressources-energetiques-a-pieds-doeuvre-pour-la-reussite-des-projets/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947908.7104433
+  },
+  "afc96a32971e0c615b9e5d1b7d552668": {
+    "url": "https://energie.gouv.tg/afrique-togo-developpement-du-secteur-lenergie-afrec-fait-sa-part/",
+    "type": "html",
+    "chunks": 8,
+    "timestamp": 1762947915.5041852
+  },
+  "d19866fa8b54c5bcba30fb815915eeb7": {
+    "url": "https://energie.gouv.tg/mme-mila-aziable-ministre-chargee-de-lenergie-echange-avec-les-partenaires-financiers-pour-latteinte-des-objectifs-du-secteur-de-lenergie/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947922.321867
+  },
+  "ba6c64ad90b3c053d71a2030a3c41c15": {
+    "url": "https://energie.gouv.tg/la-situation-energetique-dans-la-sous-region-et-ses-impacts-au-togo-la-ministre-en-charge-de-lenergie-face-a-la-presse-lome-25-avril-2024/",
+    "type": "html",
+    "chunks": 7,
+    "timestamp": 1762947929.235753
+  },
+  "50ac7d7bd5d300df4d025fb03a436dcc": {
+    "url": "https://energie.gouv.tg/deficit-energetique-dans-la-sous-region-le-comite-des-ministres-de-lautorite-du-gazoduc-de-lafrique-de-louest-agao-a-lome-pour-trouver-des-solutions-a-la-crise/",
+    "type": "html",
+    "chunks": 8,
+    "timestamp": 1762947937.1102498
+  },
+  "66ce8acf0d459a6c38f76931115dd602": {
+    "url": "https://energie.gouv.tg/lancement-du-fonds-tinga-projet-du-reseau-de-distribution-de-lenergie-electrique-des-6-grandes-villes/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947943.9318645
+  },
+  "87a7a303cbbec4dbaac5fabaf622b58d": {
+    "url": "https://energie.gouv.tg/le-theme-pour-le-8-mars-de-cette-annee-investir-en-faveur-des-femmes-accelerer-le-rythme-a-ete-adopte-comme-base-par-le-ministere-des-mines-et-de-lenergie-pour-definir-son-theme-a-savoir-a/",
+    "type": "html",
+    "chunks": 7,
+    "timestamp": 1762947951.118854
+  },
+  "3706d98f93e49639c22b6c7a1916e60a": {
+    "url": "https://energie.gouv.tg/le-projet-kamadama-au-togo-vers-une-transformation-energetique-et-une-croissance-economique-dans-le-nord-du-pays/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947958.1405916
+  },
+  "25c3074d05858f9e88cfc7e9af3e41d7": {
+    "url": "https://energie.gouv.tg/foire-et-conference-du-genre-de-lenergie-et-des-mines-une-premiere-au-togo/",
+    "type": "html",
+    "chunks": 7,
+    "timestamp": 1762947965.1228487
+  },
+  "624768a1a2d7fadb9f399523b03af853": {
+    "url": "https://energie.gouv.tg/le-togo-conclu-un-partenariat-strategique-pour-lexploitation-du-manganese-de-nayega/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947971.9413378
+  },
+  "b15ac6fa23592e8f5527d65fc9ca6d18": {
+    "url": "https://energie.gouv.tg/plan-directeur-de-la-cedeao-pour-le-developpement-des-moyens-regionaux-de-production-et-de-transport-denergie-electrique-2019-2033-la-reunion-sest-tenue-a-lome-pour-sa-mise-en-oeuvr/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947978.8296497
+  },
+  "575fceff04e47707d5d5182edda78ecd": {
+    "url": "https://energie.gouv.tg/cadre-de-concertation-entre-le-ministere-et-les-partenaires-techniques-et-financiers/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762947985.6413262
+  },
+  "4717fdf3f7ed20235a2d56c4acea8104": {
+    "url": "https://energie.gouv.tg/le-president-de-la-republique-faure-gnassingbe-lance-les-travaux-dextension-de-la-centrale-photovoltaique-de-blitta/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947992.5561192
+  },
+  "75e76b70f3c4c83513f41740f0b9342f": {
+    "url": "https://energie.gouv.tg/la-formation-sur-le-leadership-feminin-et-des-debats-ont-marque-la-journee-de-8-mars-des-femmes-du-mdprem/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762947999.4261577
+  },
+  "bef91609cfab6573ccbb57a4240e2bb4": {
+    "url": "https://energie.gouv.tg/favoriser-la-formation-qualifiante-et-lemployabilite-des-femmes-dans-les-metiers-de-lenergie-la-ministre-lance-les-activites-en-marge-de-08-mars/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762948006.4479895
+  },
+  "06437e12a9883b71bc6b70d0d531b263": {
+    "url": "https://energie.gouv.tg/le-togo-signe-un-accord-de-financement-de-60-millions-de-dollars-avec-la-banque-mondiale/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762948013.4482703
+  },
+  "c716e72680c7dc15c376e557d121170b": {
+    "url": "https://energie.gouv.tg/communique-de-presse-relatif-a-lintegration-du-togo-a-ligf/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762948021.7652557
+  },
+  "d238d2447f833ca59b26d3a068dc560a": {
+    "url": "https://energie.gouv.tg/le-ministere-echange-avec-les-partenaires-techniques-et-financiers/",
+    "type": "html",
+    "chunks": 5,
+    "timestamp": 1762948028.6052022
+  },
+  "dd61755fc9d1ce19f3557744f4912c50": {
+    "url": "https://energie.gouv.tg/avis-portant-report-de-la-date-de-depot-et-douverture-des-plis-du-dossier-de-prequalification-dpq-na003-at2er-prmp-2022/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762948035.716678
+  },
+  "4107ecbcaabfe896b07024940b54e718": {
+    "url": "https://energie.gouv.tg/avis-dappel-public-a-candidature-le-prefinancement-la-fourniture-linstallation-et-lexploitation-de-70-000-lampadaires-solaires-au-togo/",
+    "type": "html",
+    "chunks": 6,
+    "timestamp": 1762948042.7483177
+  },
+  "4cdf3f44144970157410dd6c117deb78": {
+    "url": "https://energie.gouv.tg/presentation-du-fonds-tinga-aux-partenaires-techniques-et-financiers/",
+    "type": "html",
+    "chunks": 4,
+    "timestamp": 1762948049.4013784
+  }
+}

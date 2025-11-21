@@ -1,31 +1,27 @@
-#import necessary libraries
+# FILE: chat_api.py
 from dotenv import load_dotenv
 import os
-from langchain_chroma import Chroma
+import gradio as gr
+from typing import List, Optional
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel
 
+# === LANGCHAIN IMPORTS ===
+from langchain_chroma import Chroma
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough
 from langchain_core.prompts import PromptTemplate
 from langchain_huggingface import HuggingFaceEmbeddings
-
-import gradio as gr
-
-
-
 from langchain_groq import ChatGroq
 
-
-# Load environment variables from .env
+# === LOAD ENV ===
 load_dotenv()
-
-# Access the API_KEY
 groq_api_key = os.getenv("API_KEY")
 
-# Initialize the Groq LLM with the API key
+# === INITIALIZE LLM ===
+llm = ChatGroq(model="llama-3.3-70b-versatile", api_key=groq_api_key)
 
-llm = ChatGroq(model="llama-3.3-70b-versatile",api_key=groq_api_key)
-
-# Define the RAG prompt template
+# === RAG PROMPT ===
 template = ("""You are an assistant specialized in MDERM (Ministère délégué chargé de l'énergie et des ressources minières).
 Answer strictly based on the provided context.
 
@@ -41,32 +37,20 @@ Format:
 - If the question is specific → short, factual answer (bullets if useful).
 - If the question is broad → provide a comprehensive, structured response (~500 words) with clear sections.
 
-    Context: {context}
+Context: {context}
 
-    Question: {question}
+Question: {question}
 
-    Answer:""")
+Answer:""")
 
 rag_prompt = PromptTemplate.from_template(template)
 
-
-def format_docs(docs):
-    return "\n\n".join(d.page_content for d in docs)
-
-
-
-
+# === EMBEDDINGS & VECTORSTORE ===
 embed_model = HuggingFaceEmbeddings(model_name="mixedbread-ai/mxbai-embed-large-v1")
-
-vectorstore = Chroma(
-    collection_name="dataset_store",
-    embedding_function=embed_model,
-    persist_directory="./",
-)
-
-
+vectorstore = Chroma(collection_name="dataset_store", embedding_function=embed_model, persist_directory="./")
 retriever = vectorstore.as_retriever(search_type="mmr", k=10, fetch_k=50)
 
+# === RAG CHAIN ===
 rag_chain = (
     {"context": retriever, "question": RunnablePassthrough()}
     | rag_prompt
@@ -74,19 +58,7 @@ rag_chain = (
     | StrOutputParser()
 )
 
-#
-
-embed_model = HuggingFaceEmbeddings(model_name="mixedbread-ai/mxbai-embed-large-v1")
-
-vectorstore = Chroma(
-    collection_name="dataset_store",
-    embedding_function=embed_model,
-    persist_directory="./",
-)
-
-
-
-# === Helper formatage des Sources cliquables ================================
+# === SOURCE FORMATTING ===
 def format_sources(docs, max_items=6):
     lines, seen = [], set()
     for d in docs:
@@ -107,65 +79,83 @@ def format_sources(docs, max_items=6):
         if len(lines) >= max_items:
             break
     return ("\n\n**Sources**\n" + "\n".join(f"{i+1}. {ln}" for i, ln in enumerate(lines))) if lines else ""
-# ============================================================================
 
-
-
-
-def respond(messages, history=None):
-    user_msg = messages[-1]["content"] if isinstance(messages, list) and messages else str(messages or "")
-
-
-
+# === RESPOND FUNCTION ===
+def respond(user_message: str) -> str:
+    """
+    Retourne la réponse complète pour le message utilisateur.
+    Accepté par OpenAI-compatible endpoint.
+    """
+    # Récupérer les documents pertinents
     try:
-        # nouvelle API recommandée
-        docs = retriever.invoke(user_msg)
-        # certains wrappers retournent un objet non-list (dict, RunnableOutput...), on normalise
+        docs = retriever.invoke(user_message)
         if not isinstance(docs, list):
-            # essayer quelques clés possibles
             if isinstance(docs, dict):
                 docs = docs.get("documents") or docs.get("results") or docs.get("outputs") or docs.get("items") or []
             else:
-                # si c'est un objet LangChain RunnableOutput, le convertir en str/list
-                try:
-                    docs = list(docs)  # si itérable
-                except Exception:
-                    docs = []
+                docs = list(docs)
     except Exception:
-        # fallback: ancienne API (encore présente pour le moment)
         try:
-            docs = retriever.get_relevant_documents(user_msg)
+            docs = retriever.get_relevant_documents(user_message)
         except Exception:
             docs = []
 
+    # Générer le texte avec le RAG chain
+    full_response = "".join(chunk for chunk in rag_chain.stream(user_message))
 
-    # 2) Stream de la réponse
-    partial = ""
-    for chunk in rag_chain.stream(user_msg):
-        partial += chunk
-        yield partial
-
-    # 3) Ajout des Sources cliquables
+    # Ajouter les sources
     sources = format_sources(docs)
     if sources:
-        partial = partial.rstrip() + "\n\n" + sources
-        yield partial
+        full_response = full_response.rstrip() + "\n\n" + sources
 
+    return full_response
 
-
-demo = gr.ChatInterface(
-    fn=respond,
-    type="messages",
-    title="Assistant  dans le secteur d'énergie et des mines au Togo",
-    save_history=True,
-    flagging_mode="manual",
-    flagging_options=["Like", "Spam", "Inappropriate", "Other"],
-)
-
-if __name__ == "__main__":
+# === GRADIO INTERFACE ===
+def launch_gradio():
+    demo = gr.ChatInterface(
+        fn=respond,
+        type="messages",
+        title="Assistant MDERM",
+        save_history=True,
+        flagging_mode="manual",
+        flagging_options=["Like", "Spam", "Inappropriate", "Other"],
+    )
     demo.launch(share=True)
 
-print('ok')
+# === FASTAPI INTERFACE ===
+app = FastAPI(title="Assistant MDERM API")
 
+class Message(BaseModel):
+    role: Optional[str] = "user"
+    content: str
 
+class ChatRequest(BaseModel):
+    messages: List[Message]
+
+@app.post("/chat")
+async def chat_endpoint(request: ChatRequest):
+    try:
+        user_msg = request.messages[-1].content if request.messages else ""
+        response_text = respond(user_msg)
+        return {"response": response_text}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+# === MAIN ENTRYPOINT ===
+if __name__ == "__main__":
+    import uvicorn
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Assistant MDERM")
+    parser.add_argument("--gradio", action="store_true", help="Launch Gradio UI")
+    parser.add_argument("--fastapi", action="store_true", help="Launch FastAPI server")
+    args = parser.parse_args()
+
+    if args.gradio:
+        print("Launching Gradio...")
+        launch_gradio()
+
+    if args.fastapi:
+        print("Launching FastAPI...")
+        uvicorn.run(app, host="0.0.0.0", port=8000)
 

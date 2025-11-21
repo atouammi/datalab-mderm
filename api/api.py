@@ -6,7 +6,7 @@ Flexible FastAPI endpoint for LLM chatbot
 from fastapi import APIRouter, Query, Body
 from pydantic import BaseModel
 from typing import Optional
-from controllers.chat import respond  # your LLM function
+from controllers.chat import respond  # votre fonction LLM
 
 router = APIRouter()
 
@@ -29,12 +29,22 @@ async def chat_endpoint(
     user_question = payload.question if payload and payload.question else question
 
     if not user_question:
-        return {"query": "", "response": "No question provided."}
+        return ResponseOut(query="", response="No question provided.")
 
-    answer = respond(user_question)
+    try:
+        # CORRECTION : Appel direct avec le string, pas de liste ni de boucle
+        answer = respond(user_question)
+        
+        return ResponseOut(query=user_question, response=answer)
+        
+    except Exception as e:
+        return ResponseOut(
+            query=user_question, 
+            response=f"Erreur lors du traitement de votre question: {str(e)}"
+        )
 
-    # Ensure we have a string
-    if hasattr(answer, "__iter__") and not isinstance(answer, str):
-        answer = "".join(answer)
 
-    return ResponseOut(query=user_question, response=answer)
+# Endpoint de santé
+@router.get("/health")
+async def health_check():
+    return {"status": "healthy", "service": "chat_api"}
